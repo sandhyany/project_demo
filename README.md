@@ -1,4 +1,4 @@
 # project_demo
 college project 1
 <br>
-this is my first repo
+This is my first repository
